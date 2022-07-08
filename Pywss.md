@@ -1,1 +1,1 @@
-Welcome to the Pywss wiki!
+Pywss 是一个类似 Gin 风格的后端框架。它没有采用 wsgi 标准，而是基于 socket 实现。
