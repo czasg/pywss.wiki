@@ -1,1 +1,1 @@
-Welcome to the pywss wiki!
+见 [readme](https://github.com/czasg/pywss/tree/master#readme)
